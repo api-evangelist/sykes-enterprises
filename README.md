@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sykes Enterprises is a major US corporation and Fortune 1000 company. The Sykes Enterprises API provides programmatic access to its platform services, data, and integrations for enterprise customers and partners.
+Sykes Enterprises, now operating under the Foundever brand, is a leading global provider of customer experience (CX) and business process outsourcing (BPO) services. The company delivers digital, voice, and AI‑driven solutions that help enterprises automate and enhance customer interactions across multiple channels. Its API platform offers programmatic access to account management, workforce optimization, analytics, and integration points for partners building custom workflows. The rebranding reflects a shift toward unified digital CX services while maintaining the legacy Sykes service portfolio.
 
 **Areas:** BPO · Customer Engagement · Technology
 
@@ -108,21 +108,24 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.sykes.com)
+- [Website](https://foundever.com)
+- [Documentation](https://developer.foundever.com/docs)
+- [API reference](https://developer.foundever.com/api)
 - [Blog](https://foundever.com/blog/)
+- [Terms of service](https://foundever.com/terms-of-use)
 
 ## API Evangelist rating
 
-**Kin Score 8.5** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 7.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -147,8 +150,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sykes-enterprises/](https://apis.io/providers/sykes-enterprises/).
 
